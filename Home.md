@@ -18,3 +18,39 @@ First, the ORM mappings used by Fluent NHibernate are generated.  Each table wil
 
 The source code contains a unit test project with sample unit tests.  The unit test helpers contain SQLLocalDB unit test objects that will setup a test instance, truncate test data and tear-down the test instance.  **If you use these helpers, you'll need to ensure that you use the assembly test flag to determine which database to access inside your code (called IsInUnitTest).  This flag will detect if your code is being run by a unit test project and you need to connect to the test instance and not your production data!**  Make sure you understand this danger before you attempt this.
 
+# How to Use the Unit Test Helpers
+
+You will need to create an "AssemblyCommon.cs" file inside your unit test project.  This code is executed when the assembly starts and ends.  It must call the UnitTestHelpers.Start() and .End() methods in order to setup and tear-down the SQLLocalDB.  You'll also need to download MS SQLLocalDB and install this on your machine used to test (it's free and it's tiny).  You can download SQLLocalDB here:
+
+[SQLLocalDB (64 bit version)](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x64/SqlLocalDB.MSI)
+[SQLLocalDB (32 bit version)](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x86/SqlLocaLDB.MSI)
+
+You can copy the code from the AssemblyCommon.cs file that is located in the sample unit tests of this project.  Change your instance name and database name to match what you intend to test.  Currently Fluent NHibernate is necessary in order to generate the tables in the local instance, so you'll need to at least use NHibernate inside your unit tests to generate the tables (and then you can ignore NHibernate).  You can get Fluent NHibernate from NuGet, or just copy the DLLs from this sample source.
+
+Next, you'll need to ensure that you cleanup your data every time you run a unit test.  So you'll need a test cleanup method:
+
+```C#
+[TestCleanup]
+public void Cleanup()
+{
+	UnitTestHelpers.TruncateData();
+}
+```
+
+Pre-Loading Bulk Test Data
+
+You can use the ReadData() method provided in the helpers to read an xml file containing data that you want to insert into SQLLocalDB.  First, you need to create an XML file with the default startup tags:
+
+```XML
+<?xml version="1.0" encoding="utf-8" ?>
+<data>
+	<database name="sampledata">
+        <!-- your tables here -->
+	</database>
+</data>
+```
+Make sure this XML file is set to a Build Action of "Embedded".  Then you can scrape actual data from SQL Server using this syntax:
+
+
+
+
