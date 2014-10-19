@@ -11,5 +11,10 @@ The purpose of this package is to generate the mapping objects needed in a C# pr
 
 # What is Generated
 
+First, the ORM mappings used by Fluent NHibernate are generated.  Each table will be represented by one cs file in a directory named "Tables".  Stored procedures are copied and placed into cs files in a folder named StoredProcedures.  Views are copied into the Views directory and finally, constraints are copied into one cs file in the Constraints directory.  The stored procedure, view and constraint code is used by the unit testing helpers classes.  
 
+
+# Unit Test Helpers
+
+The source code contains a unit test project with sample unit tests.  The unit test helpers contain SQLLocalDB unit test objects that will setup a test instance, truncate test data and tear-down the test instance.  **If you use these helpers, you'll need to ensure that you use the assembly test flag to determine which database to access inside your code (called IsInUnitTest).  This flag will detect if your code is being run by a unit test project and you need to connect to the test instance and not your production data!**  Make sure you understand this danger before you attempt this.
 
