@@ -51,6 +51,13 @@ You can use the ReadData() method provided in the helpers to read an xml file co
 ```
 Make sure this XML file is set to a Build Action of "Embedded".  Then you can scrape actual data from SQL Server using this syntax:
 
+```SQL
+select * from product for XML RAW ('product')
+```
+Then click on the link in SQL Server Management Studio and copy the XML code.  Paste this into the "your tables here" part of the xml above.
 
+Now you can use the UnitTestHelpers.ReadData() method as demonstrated in the sample unit tests project.  If your xml code includes a primary key that is set up for auto increment, then the unit test will override this and insert the primary key that is in your xml data.  If you don't include the primary key in your XML, then the next key will be used when the data is insert into your test instance.
 
+# More Information
 
+I'll be updating this description more in the future, but you can get more information from my blog: frankdecaire.blogspot.com.
