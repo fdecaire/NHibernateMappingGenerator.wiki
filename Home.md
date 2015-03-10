@@ -69,6 +69,5 @@ http://frankdecaire.blogspot.com/2014/11/entity-framework-unit-testing-with.html
 http://frankdecaire.blogspot.com/2014/10/fluent-nhibernate-mapping-generator.html
 http://frankdecaire.blogspot.com/2014/08/unit-testing-with-stored-procedures.html
 http://frankdecaire.blogspot.com/2014/07/unit-testing-dependencies.html
-http://frankdecaire.blogspot.com/2014/06/sqllocaldb-fast-unit-tests.html?updated-min=2014-01-01T00:00:00-05:00&updated-max=2015-01-01T00:00:00-05:00&max-results=50
-
+http://frankdecaire.blogspot.com/2014/06/sqllocaldb-fast-unit-tests.html
 
