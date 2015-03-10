@@ -61,3 +61,7 @@ Now you can use the UnitTestHelpers.ReadData() method as demonstrated in the sam
 # More Information
 
 I'll be updating this description more in the future, but you can get more information from my blog: frankdecaire.blogspot.com.
+
+Helpful Blog Articles:
+http://frankdecaire.blogspot.com/2014/12/nhibernate-mapping-utility-update.html
+
