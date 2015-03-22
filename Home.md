@@ -64,6 +64,7 @@ I'll be updating this description more in the future, but you can get more infor
 
 Helpful Blog Articles:
 
+http://frankdecaire.blogspot.com/2015/03/unit-testing-methods-that-call-stored.html
 http://frankdecaire.blogspot.com/2014/12/nhibernate-mapping-utility-update.html
 http://frankdecaire.blogspot.com/2014/11/entity-framework-unit-testing-with.html
 http://frankdecaire.blogspot.com/2014/10/fluent-nhibernate-mapping-generator.html
