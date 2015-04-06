@@ -52,7 +52,7 @@ You can use the ReadData() method provided in the helpers to read an xml file co
 Make sure this XML file is set to a Build Action of "Embedded".  Then you can scrape actual data from SQL Server using this syntax:
 
 ```SQL
-select * from product for XML RAW ('product')
+select * from product for XML RAW ('product'), ROOT('data'), ELEMENTS
 ```
 Then click on the link in SQL Server Management Studio and copy the XML code.  Paste this into the "your tables here" part of the xml above.
 
