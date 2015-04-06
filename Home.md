@@ -64,6 +64,23 @@ Then click on the link in SQL Server Management Studio and copy the XML code.  P
 
 Now you can use the UnitTestHelpers.ReadData() method as demonstrated in the sample unit tests project.  If your xml code includes a primary key that is set up for auto increment, then the unit test will override this and insert the primary key that is in your xml data.  If you don't include the primary key in your XML, then the next key will be used when the data is insert into your test instance.
 
+Your field data can be in elements like this:
+```XML
+<store>
+	<id>1</id>
+	<name>Test Store</name>
+	<address>123 Main St</address>
+	<city>Baltimore</city>
+	<state>MD</state>
+	<zip>12345</zip>
+</store>
+```
+Or in attributes like this:
+```XML
+    <store id="4" Name="Test Store" Address="123 Main St" City="Baltimore" State="MD" Zip="12345" />
+```
+
+
 # More Information
 
 I'll be updating this description more in the future, but you can get more information from my blog: frankdecaire.blogspot.com.
