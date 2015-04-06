@@ -77,7 +77,7 @@ Your field data can be in elements like this:
 ```
 Or in attributes like this:
 ```XML
-    <store id="4" Name="Test Store" Address="123 Main St" City="Baltimore" State="MD" Zip="12345" />
+<store id="4" Name="Test Store" Address="123 Main St" City="Baltimore" State="MD" Zip="12345" />
 ```
 
 
