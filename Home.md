@@ -67,7 +67,6 @@ Now you can use the UnitTestHelpers.ReadData() method as demonstrated in the sam
 Your field data can be in elements like this:
 ```XML
 <store>
-	<id>1</id>
 	<name>Test Store</name>
 	<address>123 Main St</address>
 	<city>Baltimore</city>
@@ -77,7 +76,7 @@ Your field data can be in elements like this:
 ```
 Or in attributes like this:
 ```XML
-<store id="4" Name="Test Store" Address="123 Main St" City="Baltimore" State="MD" Zip="12345" />
+<store Name="Test Store" Address="123 Main St" City="Baltimore" State="MD" Zip="12345" />
 ```
 
 
