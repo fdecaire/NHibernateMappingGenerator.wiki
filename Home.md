@@ -23,6 +23,7 @@ The source code contains a unit test project with sample unit tests.  The unit t
 You will need to create an "AssemblyCommon.cs" file inside your unit test project.  This code is executed when the assembly starts and ends.  It must call the UnitTestHelpers.Start() and .End() methods in order to setup and tear-down the SQLLocalDB.  You'll also need to download MS SQLLocalDB and install this on your machine used to test (it's free and it's tiny).  You can download SQLLocalDB here:
 
 [SQLLocalDB (64 bit version)](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x64/SqlLocalDB.MSI)
+
 [SQLLocalDB (32 bit version)](http://download.microsoft.com/download/8/D/D/8DD7BDBA-CEF7-4D8E-8C16-D9F69527F909/ENU/x86/SqlLocaLDB.MSI)
 
 You can copy the code from the AssemblyCommon.cs file that is located in the sample unit tests of this project.  Change your instance name and database name to match what you intend to test.  Currently Fluent NHibernate is necessary in order to generate the tables in the local instance, so you'll need to at least use NHibernate inside your unit tests to generate the tables (and then you can ignore NHibernate).  You can get Fluent NHibernate from NuGet, or just copy the DLLs from this sample source.
