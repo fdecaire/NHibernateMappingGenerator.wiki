@@ -59,7 +59,7 @@ SELECT * FROM product FOR XML RAW ('product'), ROOT('data'), ELEMENTS
 or
 
 ```SQL
-SELECT * FROM product FORM XML RAW ('product')
+SELECT * FROM product FOR XML RAW ('product')
 ```
 Then click on the link in SQL Server Management Studio and copy the XML code.  Paste this into the "your tables here" part of the xml above.
 
