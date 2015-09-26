@@ -38,7 +38,8 @@ public void Cleanup()
 }
 ```
 
-Pre-Loading Bulk Test Data
+
+# Pre-Loading Bulk Test Data
 
 You can use the ReadData() method provided in the helpers to read an xml file containing data that you want to insert into SQLLocalDB.  First, you need to create an XML file with the default startup tags:
 
