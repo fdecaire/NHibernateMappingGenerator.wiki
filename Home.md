@@ -98,11 +98,11 @@ I'll be updating this description more in the future, but you can get more infor
 
 Helpful Blog Articles:
 
-https://blog.frankdecaire.com/2015/03/22/unit-testing-methods-that-call-stored-procedures/
-https://blog.frankdecaire.com/2014/12/06/nhibernate-mapping-utility-update/
-https://blog.frankdecaire.com/2014/11/30/entity-framework-unit-testing-with-sqllocaldb/
-https://blog.frankdecaire.com/2014/10/04/fluent-nhibernate-mapping-generator/
-https://blog.frankdecaire.com/2014/08/09/unit-testing-with-stored-procedures/
-https://blog.frankdecaire.com/2014/07/26/unit-testing-dependencies/
-https://blog.frankdecaire.com/2014/06/21/sqllocaldb-fast-unit-tests/
+https://blog.frankdecaire.com/2015/03/22/unit-testing-methods-that-call-stored-procedures/<br/>
+https://blog.frankdecaire.com/2014/12/06/nhibernate-mapping-utility-update/<br/>
+https://blog.frankdecaire.com/2014/11/30/entity-framework-unit-testing-with-sqllocaldb/<br/>
+https://blog.frankdecaire.com/2014/10/04/fluent-nhibernate-mapping-generator/<br/>
+https://blog.frankdecaire.com/2014/08/09/unit-testing-with-stored-procedures/<br/>
+https://blog.frankdecaire.com/2014/07/26/unit-testing-dependencies/<br/>
+https://blog.frankdecaire.com/2014/06/21/sqllocaldb-fast-unit-tests/<br/>
 
